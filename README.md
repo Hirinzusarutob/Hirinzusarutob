@@ -1,6 +1,6 @@
 
 <!-- ========================================================= -->
-<!-- SHINOBI.exe | PREMIUM DEVELOPER PORTFOLIO                  -->
+<!-- SHINOBI.exe | ULTIMATE DEVELOPER PORTFOLIO                 -->
 <!-- HIRINZUSARUTOB                                             -->
 <!-- ========================================================= -->
 
@@ -16,11 +16,11 @@
 
 <!-- ANIMATED NAME -->
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=27&duration=2500&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=HIRINZUSARUTOB;THE+HIDDEN+DEVELOPER;WELCOME+TO+MY+DIGITAL+UNIVERSE" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=27&duration=2500&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=HIRINZUSARUTOB;THE+HIDDEN+DEVELOPER;WELCOME+TO+MY+DIGITAL+UNIVERSE"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Code+is+my+language.;Creativity+is+my+weapon.;Consistency+is+my+power.;I+am+always+evolving." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Code+is+my+language.;Creativity+is+my+weapon.;Consistency+is+my+power.;I+am+always+evolving."/>
 
 <br/><br/>
 
@@ -146,6 +146,7 @@ I'm passionate about technology, programming and discovering new ways to turn id
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 
 <br/><br/>
 
@@ -219,10 +220,22 @@ I'm passionate about technology, programming and discovering new ways to turn id
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hirinzusarutob&bg_color=090014&color=F97316&line=A855F7&point=FFFFFF&area=true&area_color=6D28D9&hide_border=true&custom_title=SHINOBI%20CODING%20ACTIVITY" width="100%"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://img.shields.io/badge/COMMIT-KEEP%20BUILDING-F97316?style=flat-square"/>
 <img src="https://img.shields.io/badge/LEARN-KEEP%20GROWING-A855F7?style=flat-square"/>
+
+<br/><br/>
+
+### 🐍 THE CONTRIBUTION SNAKE
+
+*Watch the snake travel through your GitHub contribution history.*
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/Hirinzusarutob/Hirinzusarutob/output/github-contribution-grid-snake-dark.svg"
+     width="100%"
+     alt="GitHub Contribution Snake Animation"/>
 
 </div>
 
