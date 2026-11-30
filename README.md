@@ -1,126 +1,144 @@
 
-<!-- ====================================================== -->
-<!--          SHINOBI.exe | HIRINZUSARUTOB                  -->
-<!--          THE HIDDEN DEVELOPER VILLAGE                  -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!-- SHINOBI.exe | PREMIUM DEVELOPER PORTFOLIO                  -->
+<!-- HIRINZUSARUTOB                                             -->
+<!-- ========================================================= -->
 
 <div align="center">
 
-<!-- CUSTOM SVG HERO BANNER -->
+<!-- CINEMATIC HERO -->
 
 <img src="assets/shinobi-banner.svg"
      width="100%"
-     alt="SHINOBI.exe - Hidden Developer Village"/>
+     alt="SHINOBI.exe"/>
 
 <br/>
 
-<!-- ANIMATED TYPING INTRO -->
+<!-- ANIMATED NAME -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=900&color=F97316&center=true&vCenter=true&width=650&lines=Welcome+to+my+Shinobi+Universe+%F0%9F%8D%A5;Code+is+my+Ninjutsu+%E2%9A%A1;Turning+Ideas+Into+Reality+%F0%9F%94%A5;Never+Stop+Learning.+Never+Stop+Building."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=27&duration=2500&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=HIRINZUSARUTOB;THE+HIDDEN+DEVELOPER;WELCOME+TO+MY+DIGITAL+UNIVERSE" />
 
-<br/><br/>
+<br/>
 
-<!-- SHINOBI STATUS BADGES -->
-
-<img src="https://img.shields.io/badge/CLASS-ROOKIE%20SHINOBI-7C3AED?style=for-the-badge&labelColor=090014"/>
-<img src="https://img.shields.io/badge/MISSION-LEVEL%20S-FF6B35?style=for-the-badge&labelColor=090014"/>
-<img src="https://img.shields.io/badge/VILLAGE-HIDDEN%20CODE-9333EA?style=for-the-badge&labelColor=090014"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Code+is+my+language.;Creativity+is+my+weapon.;Consistency+is+my+power.;I+am+always+evolving." />
 
 <br/><br/>
 
-### 「A shinobi never gives up. A developer never stops debugging.」
+<img src="https://img.shields.io/badge/IDENTITY-SHINOBI.exe-7C3AED?style=for-the-badge&labelColor=090014"/>
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-22C55E?style=for-the-badge&labelColor=090014"/>
+<img src="https://img.shields.io/badge/MODE-CREATIVE%20MIND-F97316?style=for-the-badge&labelColor=090014"/>
+
+<br/><br/>
+
+<a href="https://github.com/Hirinzusarutob">
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE%20PROFILE-white?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+**「The future belongs to those who keep creating.」**
 
 </div>
 
 ---
 
-<!-- ====================================================== -->
-<!--                    ABOUT ME                            -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!-- 01. IDENTITY                                               -->
+<!-- ========================================================= -->
 
-## 🍥 01 // SHINOBI IDENTITY
+## 🥷 01 / DEVELOPER IDENTITY
 
 <div align="center">
 
-### 🥷 WELCOME TO MY DIGITAL WORLD
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:170B2E,100:4C1D95&height=3&section=header" width="100%"/>
 
 </div>
 
 ```yaml
-Name: Hirinzusarutob
-Alias: The Hidden Coder
-Role: Developer in Progress
-Village: GitHub
-Speciality: Turning Ideas Into Code
-Mindset: Learn | Build | Improve
-Current_Mission: Becoming a Better Developer
-Status: Training Mode Activated
+developer:
+  name: Hirinzusarutob
+  alias: The Hidden Coder
+  universe: SHINOBI.exe
+  role: Developer in Progress
+
+  philosophy:
+    - Learn continuously
+    - Build creatively
+    - Think differently
+    - Never stop improving
+
+  current_status: Exploring and Building
+  mission: Turning Ideas Into Reality
 ```
 
-<img align="right" width="180" src="https://media.giphy.com/media/4gsjHZMPXdlGo/giphy.gif" alt="Anime animation"/>
+<img align="right" width="180" src="https://media.giphy.com/media/4gsjHZMPXdlGo/giphy.gif" alt="Anime coding aesthetic"/>
 
-- 🔥 Exploring the world of programming.
-- ⚡ Training my skills through real projects.
-- 🧠 Learning new technologies every day.
-- 🎯 Focused on continuous improvement.
-- 🍃 Believing that consistency beats talent.
-- 🚀 Building my own digital universe.
+### Hello, World! 👋
+
+Welcome to my digital universe.
+
+I'm passionate about technology, programming and discovering new ways to turn ideas into reality.
+
+- ⚡ Exploring the programming universe.
+- 🧠 Learning new technologies.
+- 🚀 Building creative projects.
+- 🎯 Improving my development skills.
+- 🔥 Turning challenges into opportunities.
 
 <br clear="right"/>
 
 ---
 
-<!-- ====================================================== -->
-<!--                    TERMINAL                            -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!-- 02. TERMINAL                                               -->
+<!-- ========================================================= -->
 
-## 💻 02 // THE SHINOBI TERMINAL
-
-```bash
-┌──(hirinzusarutob㉿hidden-village)-[~/universe]
-│
-├── $ whoami
-│   └── A developer with unlimited curiosity
-│
-├── $ mission --current
-│   └── Learn, create, experiment and grow
-│
-├── $ skills --train
-│   └── Programming | Problem Solving | Creativity
-│
-├── $ motto
-│   └── No shortcuts. Only progress.
-│
-├── $ special-ability
-│   └── Turning imagination into code
-│
-└── $ status
-    └── ONLINE | READY FOR NEXT MISSION
-```
+## 💻 02 / SYSTEM TERMINAL
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-22C55E?style=flat-square&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/MODE-TRAINING-A855F7?style=flat-square"/>
-<img src="https://img.shields.io/badge/ENERGY-UNLIMITED-F97316?style=flat-square"/>
+<img src="https://img.shields.io/badge/SHINOBI%20TERMINAL-ONLINE-7C3AED?style=flat-square&logo=gnometerminal&logoColor=white"/>
 
 </div>
 
+```bash
+╭────────────────────────────────────────────────╮
+│  SHINOBI.exe :: DEVELOPER CONSOLE              │
+├────────────────────────────────────────────────┤
+│                                                │
+│  $ whoami                                      │
+│  > Hirinzusarutob                              │
+│                                                │
+│  $ initialize --universe                       │
+│  > Digital Developer Universe Loaded           │
+│                                                │
+│  $ mission --current                            │
+│  > Learn / Create / Innovate                    │
+│                                                │
+│  $ developer --status                           │
+│  > Always Learning                              │
+│                                                │
+│  $ execute --next-mission                       │
+│  > Building Something Extraordinary...         │
+│                                                │
+╰────────────────────────────────────────────────╯
+```
+
 ---
 
-<!-- ====================================================== -->
-<!--                  TECH ARSENAL                           -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!-- 03. TECHNOLOGY                                             -->
+<!-- ========================================================= -->
 
-## ⚔️ 03 // SHINOBI TECH ARSENAL
+## ⚔️ 03 / TECHNOLOGY ARSENAL
 
 <div align="center">
 
-### 🌀 MY WEAPONS OF CREATION
+### MY DEVELOPMENT WEAPONS
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark&perline=7" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark&perline=7"/>
 
 <br/><br/>
 
@@ -128,176 +146,216 @@ Status: Training Mode Activated
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 
 <br/><br/>
 
-*Every tool is a weapon. Every project is a mission.*
+*Every technology is a new skill. Every skill unlocks a new possibility.*
 
 </div>
 
 ---
 
-<!-- ====================================================== -->
-<!--                   GITHUB STATS                          -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!-- 04. DEVELOPER FOCUS                                        -->
+<!-- ========================================================= -->
 
-## 📊 04 // SHINOBI PERFORMANCE CENTER
+## 🎯 04 / CURRENT FOCUS
 
 <div align="center">
 
-### ⚡ DEVELOPER ANALYTICS
+| Area | Mission |
+|:---|:---|
+| 💻 Development | Writing better code |
+| 🧠 Learning | Exploring new technologies |
+| 🚀 Projects | Building useful applications |
+| 🎨 Creativity | Creating unique experiences |
+| ⚡ Growth | Improving every day |
+
+</div>
+
+---
+
+<!-- ========================================================= -->
+<!-- 05. GITHUB ANALYTICS                                       -->
+<!-- ========================================================= -->
+
+## 📊 05 / DEVELOPER ANALYTICS
+
+<div align="center">
+
+### THE SHINOBI PERFORMANCE CENTER
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hirinzusarutob&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090014&title_color=F97316&icon_color=A855F7&text_color=FFFFFF&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hirinzusarutob&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090014&title_color=F97316&icon_color=A855F7&text_color=FFFFFF&rank_icon=github&include_all_commits=true"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hirinzusarutob&layout=compact&theme=tokyonight&hide_border=true&bg_color=090014&title_color=F97316&text_color=FFFFFF"/>
 
 <br/><br/>
 
-### 🔥 SHINOBI STREAK
+### 🔥 CONTRIBUTION STREAK
 
 <img width="75%" src="https://streak-stats.demolab.com?user=Hirinzusarutob&theme=tokyonight&hide_border=true&background=090014&ring=F97316&fire=A855F7&currStreakLabel=F97316"/>
 
+<br/><br/>
+
+### 🏆 ACHIEVEMENT SHOWCASE
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=Hirinzusarutob&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4"/>
+
 </div>
 
 ---
 
-<!-- ====================================================== -->
-<!--                CONTRIBUTION ACTIVITY                    -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!-- 06. CONTRIBUTION ACTIVITY                                  -->
+<!-- ========================================================= -->
 
-## 🔥 05 // SHINOBI ACTIVITY MAP
+## 🌌 06 / CONTRIBUTION UNIVERSE
 
 <div align="center">
 
-### 🌀 MY CODING JOURNEY
+### EVERY CONTRIBUTION TELLS A STORY
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hirinzusarutob&bg_color=090014&color=F97316&line=A855F7&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hirinzusarutob&bg_color=090014&color=F97316&line=A855F7&point=FFFFFF&area=true&area_color=6D28D9&hide_border=true&custom_title=SHINOBI%20CODING%20ACTIVITY" width="100%"/>
 
 <br/>
 
-*Every contribution is another step toward mastery.*
+<img src="https://img.shields.io/badge/COMMIT-KEEP%20BUILDING-F97316?style=flat-square"/>
+<img src="https://img.shields.io/badge/LEARN-KEEP%20GROWING-A855F7?style=flat-square"/>
 
 </div>
 
 ---
 
-<!-- ====================================================== -->
-<!--                    PROJECTS                             -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!-- 07. PROJECT SHOWCASE                                       -->
+<!-- ========================================================= -->
 
-## 🚀 06 // SECRET MISSIONS
+## 🚀 07 / CLASSIFIED PROJECT MISSIONS
 
 <div align="center">
 
-### 🎯 MISSIONS IN MY DEVELOPER JOURNEY
-
-| Mission | Description | Status |
-|:---|:---|:---|
-| 🥷 Mission 01 | Explore programming | In Progress |
-| ⚡ Mission 02 | Build creative applications | Training |
-| 🍥 Mission 03 | Master new technologies | Ongoing |
+### MY DIGITAL CREATIONS
 
 </div>
 
-### 🗂️ FEATURED REPOSITORIES
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🥷 MISSION 01
+
+**My First Project**
+
+A place for my first programming experiments and creative ideas.
+
+<a href="https://github.com/Hirinzusarutob?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-7C3AED?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ MISSION 02
+
+**Creative Development**
+
+Exploring new technologies and building useful applications.
+
+<a href="https://github.com/Hirinzusarutob?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-F97316?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
 <a href="https://github.com/Hirinzusarutob?tab=repositories">
-
-<img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-181717?style=for-the-badge&logo=github"/>
 </a>
 
+</div>
+
+---
+
+<!-- ========================================================= -->
+<!-- 08. DEVELOPER PHILOSOPHY                                   -->
+<!-- ========================================================= -->
+
+## 🧬 08 / SHINOBI MINDSET
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Think+Beyond+Limits.;Build+Beyond+Expectations.;Learn+Beyond+Boundaries.;Never+Stop+Evolving."/>
+
 <br/><br/>
 
-*Discover my experiments, projects and coding adventures.*
+| Principle | Meaning |
+|:---|:---|
+| 🔥 Discipline | Consistency creates progress |
+| 🧠 Curiosity | Always ask why |
+| ⚡ Creativity | Build something different |
+| 🚀 Persistence | Never give up learning |
 
 </div>
 
 ---
 
-<!-- ====================================================== -->
-<!--                   PHILOSOPHY                            -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!-- 09. CONNECT                                                -->
+<!-- ========================================================= -->
 
-## 🧠 07 // SHINOBI PHILOSOPHY
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1200&color=A855F7&center=true&vCenter=true&width=650&lines=Small+steps+lead+to+great+achievements.;Every+bug+is+another+lesson.;Your+only+competition+is+yourself.;Keep+coding.+Keep+evolving."/>
-
-<br/><br/>
-
-> "The true strength of a developer is the courage to keep learning."
-
-<br/>
-
-### 🍃 MY PERSONAL CODE
-
-**DREAM BIG. CODE HARD. NEVER GIVE UP.**
-
-</div>
-
----
-
-<!-- ====================================================== -->
-<!--                    CONNECT                              -->
-<!-- ====================================================== -->
-
-## 🌐 08 // CONNECT WITH THE VILLAGE
+## 🌐 09 / CONNECT WITH THE VILLAGE
 
 <div align="center">
 
-### 🤝 LET'S CONNECT AND BUILD SOMETHING AMAZING
+### LET'S CREATE SOMETHING EXTRAORDINARY
 
 <br/>
 
 <a href="https://github.com/Hirinzusarutob">
-
-<img src="https://img.shields.io/badge/GitHub-MY%20PROFILE-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20JOURNEY-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://github.com/Hirinzusarutob?tab=repositories">
-
-<img src="https://img.shields.io/badge/Repositories-EXPLORE-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-
+<img src="https://img.shields.io/badge/PROJECTS-EXPLORE%20MY%20WORK-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Hirinzusarutob&label=PROFILE+VISITORS&color=7C3AED&style=for-the-badge"/>
-
-<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=Hirinzusarutob&label=PROFILE%20VISITORS&color=7C3AED&style=for-the-badge"/>
 
 </div>
 
 ---
 
-<!-- ====================================================== -->
-<!--                    FINAL SECTION                        -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!-- 10. FINAL ANIMATED FOOTER                                  -->
+<!-- ========================================================= -->
 
 <div align="center">
 
-### 🍥 THANKS FOR VISITING MY HIDDEN VILLAGE
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=600&lines=SHINOBI+NEVER+QUITS.;DEVELOPERS+NEVER+STOP+CREATING.;SEE+YOU+IN+THE+NEXT+MISSION+%F0%9F%94%A5"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=22&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=THANKS+FOR+VISITING+MY+UNIVERSE+%F0%9F%8D%A5;THE+NEXT+MISSION+AWAITS.;KEEP+CODING.+KEEP+EVOLVING."/>
 
 <br/><br/>
 
-**⚡ CODE • CREATE • INNOVATE • REPEAT ⚡**
+**SHINOBI.exe**
+
+*Code. Create. Innovate. Repeat.*
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:3B0764,100:7C2D12&height=140&section=footer"/>
+<img src="https://img.shields.io/badge/END%20OF%20TRANSMISSION-SYSTEM%20ONLINE-7C3AED?style=for-the-badge"/>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:3B0764,70:7C2D12,100:090014&height=160&section=footer&animation=fadeIn"/>
 
 </div>
 
-<!-- ====================================================== -->
-<!--               END OF SHINOBI.exe                        -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!-- END OF SHINOBI.exe                                         -->
+<!-- ========================================================= -->
