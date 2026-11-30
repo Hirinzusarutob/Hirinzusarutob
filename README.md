@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="assets/shinobi-banner.svg"
+       width="100%"
+       alt="SHINOBI.exe Banner"/>
+</div>
 <img src="assets/shinobi-banner.svg" width="100%" alt="Shinobi developer banner"/>
 <div align="center">
 
