@@ -1,4 +1,4 @@
-
+<img src="assets/shinobi-banner.svg" width="100%" alt="Shinobi developer banner"/>
 <div align="center">
 
 <!-- ═══════════════ SHINOBI HEADER ═══════════════ -->
