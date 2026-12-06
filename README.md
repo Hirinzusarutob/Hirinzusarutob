@@ -1,374 +1,220 @@
-
-<!-- ========================================================= -->
-<!-- SHINOBI.exe | ULTIMATE DEVELOPER PORTFOLIO                 -->
-<!-- HIRINZUSARUTOB                                             -->
-<!-- ========================================================= -->
+<!--
+  GitHub Profile README
+  Maintained by G R Sudhanva Kaushik
+-->
 
 <div align="center">
 
-<!-- CINEMATIC HERO -->
+  <h1>G R Sudhanva Kaushik</h1>
+  <h3>ECE Undergraduate · Software & Web Development · Applied AI · IoT</h3>
 
-<img src="assets/shinobi-banner.svg"
-     width="100%"
-     alt="SHINOBI.exe"/>
+  <p>
+    Building practical digital solutions through code, experimentation and collaboration.
+  </p>
+
+  <p>
+    <a href="https://github.com/Hirinzusarutob">
+      <img src="https://img.shields.io/badge/GitHub-Hirinzusarutob-181717?style=for-the-badge&logo=github" alt="GitHub profile"/>
+    </a>
+    <a href="https://astra-health-360.onrender.com">
+      <img src="https://img.shields.io/badge/Live%20Demo-ASTRA%20Health%20360-2563EB?style=for-the-badge" alt="ASTRA Health 360 demo"/>
+    </a>
+    <a href="https://smart-city-traffic-management-kq46.onrender.com">
+      <img src="https://img.shields.io/badge/Live%20Demo-Smart%20City-0F766E?style=for-the-badge" alt="Smart City demo"/>
+    </a>
+  </p>
+
+  <img src="https://komarev.com/ghpvc/?username=Hirinzusarutob&label=PROFILE%20VIEWS&color=2563EB&style=flat" alt="Profile views"/>
+
+</div>
+
+---
+
+## About
+
+I am a **third-year B.E. Electronics and Communication Engineering student** at **Channabasaveshwara Institute of Technology, Gubbi**, expected to graduate in **2028**.
+
+I am interested in software development, web applications, applied machine learning and the intersection of software with electronics and IoT. I enjoy taking an idea from an early concept to a working demonstration, learning the technologies required along the way, and improving the result through testing and iteration.
+
+I also enjoy helping peers and friends with their technical work. This has included building demonstration websites for local businesses and guiding students through project structure, Git/GitHub, development workflows and deployment.
+
+- **Current direction:** Python, Flask, full-stack web development, AI/ML and IoT.
+- **Approach:** Learn by building, document honestly, and improve continuously.
+- **Collaboration:** Open to learning opportunities, internships, project collaborations and technical communities.
+
+## Technical Skills
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,flask,sqlite,mysql,git,github,vscode&perline=6" alt="Technology skills"/>
+
+</div>
+
+| Area | Technologies and tools |
+|---|---|
+| Programming | Python, C, C++ |
+| Web development | HTML, CSS, JavaScript, Flask |
+| Data and databases | SQL, SQLite, MySQL, DBMS fundamentals |
+| AI and data science | Scikit-learn, Pandas, NumPy; introductory machine-learning workflows |
+| Development tools | Git, GitHub, VS Code |
+| Exploring | IoT systems, sensor integration, embedded development and applied AI |
+
+*Skill levels are developing through coursework, independent practice and project implementation.*
+
+---
+
+## Selected Projects
+
+A selection of academic, experimental and collaborative projects. Each project is presented with its current scope and implementation status.
+
+### 1. Smart Bengaluru Traffic Management System
+
+**Python · Flask · JavaScript · Leaflet · Three.js**
+
+An interactive traffic-management prototype focused on Bengaluru. It brings junction-level traffic visualisation, incident reporting, assistance-request workflows, signal-setting interfaces and alternate-route comparison into one dashboard.
+
+- Interactive map with configured Bengaluru junctions.
+- Traffic-density categories and dashboard summaries.
+- Incident reporting and assistance-request status workflow.
+- Adaptive/manual signal-setting interface.
+- Alternate driving-route comparison using public mapping services.
+
+**Status and scope:** Academic/hackathon demonstration. Traffic values are simulated; the prototype does not control physical traffic signals, receive live CCTV feeds or dispatch real response teams.
+
+[Repository](https://github.com/Hirinzusarutob/Smart-City-Traffic-Management) · [Live demo](https://smart-city-traffic-management-kq46.onrender.com)
+
+### 2. ASTRA Health 360 — Astronaut Health Monitoring & Mission Support
+
+**Python · Flask · SQLite · Scikit-learn · JavaScript · OpenRouter API**
+
+An educational space-health and mission-support dashboard exploring how crew records, health measurements, wellness information, anomaly detection and mission context can be brought together.
+
+- Crew profiles and health-measurement records.
+- Experimental Isolation Forest anomaly flags.
+- Wellness, fitness, medication, inventory and environment modules.
+- AI-assisted question answering through OpenRouter.
+- Simulated sensor and mission-communications workflows.
+- Public ISS-position lookup when the external service is available.
+
+**Status and scope:** Research/educational prototype. Synthetic baselines and simulated sensor/communications data are clearly distinguished from real measurements. It is not a medical device or a NASA operational system.
+
+[Repository](https://github.com/Hirinzusarutob/ASTRA-HEALTH-360) · [Live demo](https://astra-health-360.onrender.com)
+
+### 3. AEROINTEL — Aerospace Engine Health Intelligence
+
+**Python · Flask · Pandas · NumPy · Scikit-learn · Chart.js · Three.js**
+
+An engineering analytics prototype for exploring engine-condition datasets, training classification models and reviewing diagnostic results.
+
+- Dataset preview, sensor statistics and data-quality summaries.
+- Random Forest engine-condition classification workflow.
+- Model evaluation metrics and feature-importance views.
+- Diagnostic prediction interface and report exports.
+- Separate experimental Remaining Useful Life regression workflow using NASA C-MAPSS FD001 data.
+
+**Status and scope:** Research and development prototype. Model outputs are dataset-dependent and are not certified for aircraft operation, airworthiness or maintenance decisions.
+
+[Repository](https://github.com/Hirinzusarutob/AEROINTEL)
+
+### 4. NEXUS Smart Library
+
+**React · JavaScript · Vite · Tailwind CSS · React Router**
+
+A digital library workspace concept for book discovery and day-to-day library workflows.
+
+- Book catalogue with search and filtering.
+- Book, member, circulation and reservation interfaces.
+- QR-based book identity and public book-information views.
+- Dashboard summaries, reports and activity views.
+
+**Status and scope:** The frontend is the primary implemented portion. Several backend, database, MQTT and ESP32 integration files are scaffolding/placeholders; those integrations should not be considered operational yet.
+
+[Repository](https://github.com/Hirinzusarutob/NEXUS-SMART-LIBRARY)
+
+### 5. Jal Suraksha — Packaged Drinking-Water Bottle Verification Concept
+
+**Python · Flask · Web development · Product concept**
+
+A product-oriented concept for helping people verify packaged drinking-water bottles and report suspected duplicate, refilled or misrepresented products. The broader goal is to explore a verification workflow that can support multiple brands and cases where a QR code may not be available.
+
+**Status and scope:** Product concept/prototype under development. Any authenticity or safety decision would require verified manufacturer data, reliable validation methods and appropriate regulatory/industry participation.
+
+### 6. News Classifier
+
+**Python · Flask · Machine Learning · Web development**
+
+A web application concept that classifies news content using a Python-based workflow and presents the result through a Flask interface.
+
+### 7. Lights That Follow You — IoT Project
+
+**IoT · Sensors · Electronics · Embedded systems**
+
+An individual project in progress exploring a lighting system that responds to a person's movement or presence. The web interface has been developed; the hardware implementation and sensor integration are planned as the next practical stage.
+
+### 8. Collaborative Website Demonstrations
+
+**Python/Flask · HTML · CSS · JavaScript**
+
+I have voluntarily helped friends with website demonstrations for local businesses, including an automotive glass store and cafés. These are collaborative learning and demonstration efforts—not businesses owned or operated by me.
+
+- [Sri Rajarajeshwari Glass Works — website demo repository](https://github.com/Hirinzusarutob/sri-rajarajeshwari-glass-works)
+
+---
+
+## Hackathons, Collaboration & Activities
+
+- Participated in **6+ hackathons**, gaining experience in collaborative problem-solving and rapid prototyping.
+- **RRIT Bengaluru Smart City Hackathon:** Received appreciation and a certificate for work on a real-world problem statement.
+- **NASA Space Apps Challenge:** Contributed to a team project focused on an AI-assisted Astronaut Health Monitoring System, developed as ASTRA Health 360.
+- **Team Electrode:** Participated in group singing and collaborative team activities; the team has received competition prizes.
+- Peer support: Help students understand website project workflows, folder structures, terminal usage, Git/GitHub and deployment basics.
+
+---
+
+## Learning & Development
+
+I am continuously strengthening my foundations and expanding my practical experience in:
+
+- Python programming and backend development.
+- Frontend development and responsive interfaces.
+- Database design and application data handling.
+- Machine-learning fundamentals and responsible model evaluation.
+- IoT concepts, sensors and hardware/software integration.
+- Software engineering practices, version control and deployment.
+
+## GitHub Activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hirinzusarutob&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hirinzusarutob&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
 
 <br/>
 
-<!-- ANIMATED NAME -->
+<img width="85%" src="https://streak-stats.demolab.com?user=Hirinzusarutob&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=27&duration=2500&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=HIRINZUSARUTOB;THE+HIDDEN+DEVELOPER;WELCOME+TO+MY+DIGITAL+UNIVERSE"/>
+</div>
 
-<br/>
+---
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Code+is+my+language.;Creativity+is+my+weapon.;Consistency+is+my+power.;I+am+always+evolving."/>
+## Connect
 
-<br/><br/>
+I welcome opportunities to learn from developers, collaborate on meaningful projects, contribute to technical communities and gain practical industry experience.
 
-<img src="https://img.shields.io/badge/IDENTITY-SHINOBI.exe-7C3AED?style=for-the-badge&labelColor=090014"/>
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-22C55E?style=for-the-badge&labelColor=090014"/>
-<img src="https://img.shields.io/badge/MODE-CREATIVE%20MIND-F97316?style=for-the-badge&labelColor=090014"/>
-
-<br/><br/>
+<div align="center">
 
 <a href="https://github.com/Hirinzusarutob">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE%20PROFILE-white?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-<br/><br/>
-
-**「The future belongs to those who keep creating.」**
-
-</div>
-
----
-
-<!-- ========================================================= -->
-<!-- 01. IDENTITY                                               -->
-<!-- ========================================================= -->
-
-## 🥷 01 / DEVELOPER IDENTITY
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:170B2E,100:4C1D95&height=3&section=header" width="100%"/>
-
-</div>
-
-```yaml
-developer:
-  name: Hirinzusarutob
-  alias: The Hidden Coder
-  universe: SHINOBI.exe
-  role: Developer in Progress
-
-  philosophy:
-    - Learn continuously
-    - Build creatively
-    - Think differently
-    - Never stop improving
-
-  current_status: Exploring and Building
-  mission: Turning Ideas Into Reality
-```
-
-<img align="right" width="180" src="https://media.giphy.com/media/4gsjHZMPXdlGo/giphy.gif" alt="Anime coding aesthetic"/>
-
-### Hello, World! 👋
-
-Welcome to my digital universe.
-
-I'm passionate about technology, programming and discovering new ways to turn ideas into reality.
-
-- ⚡ Exploring the programming universe.
-- 🧠 Learning new technologies.
-- 🚀 Building creative projects.
-- 🎯 Improving my development skills.
-- 🔥 Turning challenges into opportunities.
-
-<br clear="right"/>
-
----
-
-<!-- ========================================================= -->
-<!-- 02. TERMINAL                                               -->
-<!-- ========================================================= -->
-
-## 💻 02 / SYSTEM TERMINAL
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/SHINOBI%20TERMINAL-ONLINE-7C3AED?style=flat-square&logo=gnometerminal&logoColor=white"/>
-
-</div>
-
-```bash
-╭────────────────────────────────────────────────╮
-│  SHINOBI.exe :: DEVELOPER CONSOLE              │
-├────────────────────────────────────────────────┤
-│                                                │
-│  $ whoami                                      │
-│  > Hirinzusarutob                              │
-│                                                │
-│  $ initialize --universe                       │
-│  > Digital Developer Universe Loaded           │
-│                                                │
-│  $ mission --current                            │
-│  > Learn / Create / Innovate                    │
-│                                                │
-│  $ developer --status                           │
-│  > Always Learning                              │
-│                                                │
-│  $ execute --next-mission                       │
-│  > Building Something Extraordinary...         │
-│                                                │
-╰────────────────────────────────────────────────╯
-```
-
----
-
-<!-- ========================================================= -->
-<!-- 03. TECHNOLOGY                                             -->
-<!-- ========================================================= -->
-
-## ⚔️ 03 / TECHNOLOGY ARSENAL
-
-<div align="center">
-
-### MY DEVELOPMENT WEAPONS
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark&perline=7"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-<br/><br/>
-
-*Every technology is a new skill. Every skill unlocks a new possibility.*
-
-</div>
-
----
-
-<!-- ========================================================= -->
-<!-- 04. DEVELOPER FOCUS                                        -->
-<!-- ========================================================= -->
-
-## 🎯 04 / CURRENT FOCUS
-
-<div align="center">
-
-| Area | Mission |
-|:---|:---|
-| 💻 Development | Writing better code |
-| 🧠 Learning | Exploring new technologies |
-| 🚀 Projects | Building useful applications |
-| 🎨 Creativity | Creating unique experiences |
-| ⚡ Growth | Improving every day |
-
-</div>
-
----
-
-<!-- ========================================================= -->
-<!-- 05. GITHUB ANALYTICS                                       -->
-<!-- ========================================================= -->
-
-## 📊 05 / DEVELOPER ANALYTICS
-
-<div align="center">
-
-### THE SHINOBI PERFORMANCE CENTER
-
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hirinzusarutob&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090014&title_color=F97316&icon_color=A855F7&text_color=FFFFFF&rank_icon=github&include_all_commits=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hirinzusarutob&layout=compact&theme=tokyonight&hide_border=true&bg_color=090014&title_color=F97316&text_color=FFFFFF"/>
-
-<br/><br/>
-
-### 🔥 CONTRIBUTION STREAK
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Hirinzusarutob&theme=tokyonight&hide_border=true&background=090014&ring=F97316&fire=A855F7&currStreakLabel=F97316"/>
-
-<br/><br/>
-
-### 🏆 ACHIEVEMENT SHOWCASE
-
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=Hirinzusarutob&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4"/>
-
-</div>
-
----
-
-<!-- ========================================================= -->
-<!-- 06. CONTRIBUTION ACTIVITY                                  -->
-<!-- ========================================================= -->
-
-## 🌌 06 / CONTRIBUTION UNIVERSE
-
-<div align="center">
-
-### EVERY CONTRIBUTION TELLS A STORY
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hirinzusarutob&bg_color=090014&color=F97316&line=A855F7&point=FFFFFF&area=true&area_color=6D28D9&hide_border=true&custom_title=SHINOBI%20CODING%20ACTIVITY" width="100%"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/COMMIT-KEEP%20BUILDING-F97316?style=flat-square"/>
-<img src="https://img.shields.io/badge/LEARN-KEEP%20GROWING-A855F7?style=flat-square"/>
-
-<br/><br/>
-
-### 🐍 THE CONTRIBUTION SNAKE
-
-*Watch the snake travel through your GitHub contribution history.*
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Hirinzusarutob/Hirinzusarutob/output/github-contribution-grid-snake-dark.svg"
-     width="100%"
-     alt="GitHub Contribution Snake Animation"/>
-
-</div>
-
----
-
-<!-- ========================================================= -->
-<!-- 07. PROJECT SHOWCASE                                       -->
-<!-- ========================================================= -->
-
-## 🚀 07 / CLASSIFIED PROJECT MISSIONS
-
-<div align="center">
-
-### MY DIGITAL CREATIONS
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🥷 MISSION 01
-
-**My First Project**
-
-A place for my first programming experiments and creative ideas.
-
-<a href="https://github.com/Hirinzusarutob?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-7C3AED?style=for-the-badge&logo=github"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ MISSION 02
-
-**Creative Development**
-
-Exploring new technologies and building useful applications.
-
-<a href="https://github.com/Hirinzusarutob?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-F97316?style=for-the-badge&logo=github"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/Hirinzusarutob?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-181717?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
 
 </div>
 
 ---
 
-<!-- ========================================================= -->
-<!-- 08. DEVELOPER PHILOSOPHY                                   -->
-<!-- ========================================================= -->
-
-## 🧬 08 / SHINOBI MINDSET
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3500&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Think+Beyond+Limits.;Build+Beyond+Expectations.;Learn+Beyond+Boundaries.;Never+Stop+Evolving."/>
+**Learn continuously. Build responsibly. Create with purpose.**
 
-<br/><br/>
-
-| Principle | Meaning |
-|:---|:---|
-| 🔥 Discipline | Consistency creates progress |
-| 🧠 Curiosity | Always ask why |
-| ⚡ Creativity | Build something different |
-| 🚀 Persistence | Never give up learning |
+*Thanks for visiting my GitHub profile.*
 
 </div>
-
----
-
-<!-- ========================================================= -->
-<!-- 09. CONNECT                                                -->
-<!-- ========================================================= -->
-
-## 🌐 09 / CONNECT WITH THE VILLAGE
-
-<div align="center">
-
-### LET'S CREATE SOMETHING EXTRAORDINARY
-
-<br/>
-
-<a href="https://github.com/Hirinzusarutob">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20JOURNEY-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Hirinzusarutob?tab=repositories">
-<img src="https://img.shields.io/badge/PROJECTS-EXPLORE%20MY%20WORK-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Hirinzusarutob&label=PROFILE%20VISITORS&color=7C3AED&style=for-the-badge"/>
-
-</div>
-
----
-
-<!-- ========================================================= -->
-<!-- 10. FINAL ANIMATED FOOTER                                  -->
-<!-- ========================================================= -->
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=22&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=THANKS+FOR+VISITING+MY+UNIVERSE+%F0%9F%8D%A5;THE+NEXT+MISSION+AWAITS.;KEEP+CODING.+KEEP+EVOLVING."/>
-
-<br/><br/>
-
-**SHINOBI.exe**
-
-*Code. Create. Innovate. Repeat.*
-
-<br/>
-
-<img src="https://img.shields.io/badge/END%20OF%20TRANSMISSION-SYSTEM%20ONLINE-7C3AED?style=for-the-badge"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:3B0764,70:7C2D12,100:090014&height=160&section=footer&animation=fadeIn"/>
-
-</div>
-
-<!-- ========================================================= -->
-<!-- END OF SHINOBI.exe                                         -->
-<!-- ========================================================= -->
